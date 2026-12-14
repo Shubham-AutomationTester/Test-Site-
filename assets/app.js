@@ -791,3 +791,23 @@ measure();
  });
  update();
 })();
+
+document.addEventListener('DOMContentLoaded', () => {
+  const badges = document.querySelectorAll('.cert-badge');
+
+  badges.forEach((badge) => {
+    badge.removeAttribute('role');
+    badge.removeAttribute('tabindex');
+    badge.removeAttribute('data-modal');
+    badge.removeAttribute('data-cert');
+
+    badge.addEventListener(
+      'click',
+      (event) => {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+      },
+      true
+    );
+  });
+});
