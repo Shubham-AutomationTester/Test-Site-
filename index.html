@@ -3,11 +3,57 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Certifications &amp; Specialized Training</title>
+  <title>Shubham Sharma — QA Lead, SDET &amp; Automation Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body id="top">
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a href="#certifications" class="brand-mark">SS · QA</a>
+      <button
+        id="goo-toggle"
+        class="goo-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="goo-nav"
+        aria-label="Open navigation"
+      >
+        Menu
+      </button>
+      <div id="goo-nav" class="goo-nav" inert>
+        <span class="goo-slot"><a href="#certifications" class="goo-link">Certifications</a></span>
+        <span class="goo-slot"><a href="#workflows" class="goo-link">Case Studies</a></span>
+        <span class="goo-slot"><a href="#projects" class="goo-link">Projects</a></span>
+        <span class="goo-slot"><a href="#requirement-section" class="goo-link">Contact</a></span>
+      </div>
+    </nav>
+  </header>
+
   <main>
+    <section class="hero-section">
+      <div class="container">
+        <p class="eyebrow">SENIOR QA ENGINEER · SDET · RELEASE GOVERNANCE</p>
+        <h1 class="hero-title">Quality Engineering Built for Zero-Defect Releases</h1>
+        <p class="hero-subtitle">
+          Playwright automation, API &amp; schema validation, enterprise search/crawler verification, and end-to-end release sign-off.
+        </p>
+        <div class="hero-actions">
+          <a
+            id="hero-resume-btn"
+            class="btn-primary"
+            href="Shubham_Sharma_Resume_Updated.pdf"
+            download="Shubham_Sharma_Resume_Updated.pdf"
+          >
+            Download Resume PDF
+          </a>
+          <a href="#requirement-section" class="btn-secondary">Share Requirement</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Specialized Training -->
     <section class="certifications-section" id="certifications">
       <div class="certifications-header">
         <p class="eyebrow">VERIFIED CREDENTIALS</p>
@@ -19,7 +65,7 @@
 
       <div class="cert-marquee" aria-label="Certifications and specialized training logos">
         <div class="cert-track">
-          <!-- Set 1 -->
+          <!-- Set 1 (display-only logos; click-to-open details disabled) -->
           <div class="cert-badge" title="Google AI — AI for Data Analysis">
             <div class="cert-icon-wrap" aria-hidden="true">
               <svg class="google-g-logo" viewBox="0 0 24 24" width="24" height="24">
@@ -90,7 +136,7 @@
             <span class="cert-issuer">GOOGLE AI</span>
           </div>
 
-          <!-- Duplicate set for seamless horizontal loop -->
+          <!-- Set 2 (duplicate for seamless horizontal loop) -->
           <div class="cert-badge" aria-hidden="true">
             <div class="cert-icon-wrap">
               <svg class="google-g-logo" viewBox="0 0 24 24" width="24" height="24">
@@ -163,7 +209,181 @@
         </div>
       </div>
     </section>
+
+    <!-- Domain & Client Verification -->
+    <section class="workflows-section" id="workflows">
+      <div class="container">
+        <div class="section-head-row">
+          <div>
+            <p class="eyebrow">DOMAIN &amp; CLIENT VERIFICATION</p>
+            <h2>Tested Workflows &amp; Case Studies</h2>
+            <p class="subtitle">
+              Click any verification case study below to inspect manual test scenarios and defect findings.
+            </p>
+          </div>
+          <a
+            id="workflows-pdf-btn"
+            class="btn-secondary"
+            href="Shubham_Sharma_Resume_Updated.pdf"
+            download="Shubham_Sharma_Resume_Updated.pdf"
+          >
+            Print / Save Resume PDF
+          </a>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card" data-case-key="ecommerce-checkout">
+            <h3>E-Commerce &amp; Checkout</h3>
+            <p>Cart mutations, promo eligibility rules, checkout validation, and order flow checks.</p>
+          </article>
+          <article class="info-card" data-case-key="saas-portals">
+            <h3>SaaS &amp; Admin Portals</h3>
+            <p>RBAC enforcement, multi-filter tables, pagination states, and API/network sanity.</p>
+          </article>
+          <article class="info-card" data-case-key="responsive-web">
+            <h3>Responsive Web &amp; Mobile</h3>
+            <p>Cross-viewport layout integrity, focus/hover states, and mobile navigation checks.</p>
+          </article>
+          <article class="info-card" data-case-key="api-devtools">
+            <h3>API &amp; DevTools Sanity</h3>
+            <p>HTTP status assertions, JSON payload verification, and console/network log audits.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured QA Projects -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <p class="eyebrow">AUTOMATION &amp; ARCHITECTURE</p>
+        <h2>Featured QA Projects</h2>
+        <div class="fp-grid">
+          <div class="fp-pills" role="tablist" aria-label="Featured QA Projects">
+            <button class="fp-pill" id="fp-tab-1" role="tab" aria-selected="true" aria-expanded="true" aria-controls="fp-panel-1">
+              Playwright &amp; API Suite
+            </button>
+            <button class="fp-pill" id="fp-tab-2" role="tab" aria-selected="false" aria-expanded="false" aria-controls="fp-panel-2">
+              15,000-URL Crawler QA
+            </button>
+            <button class="fp-pill" id="fp-tab-3" role="tab" aria-selected="false" aria-expanded="false" aria-controls="fp-panel-3">
+              Search &amp; RAG Validation
+            </button>
+          </div>
+          <div class="fp-panels">
+            <div id="fp-panel-1" class="fp-panel">
+              <div class="fp-panel-inner">
+                <h3>Playwright &amp; API Suite</h3>
+                <p>Modular Page Object automation with network interception and REST/JSON schema checks.</p>
+              </div>
+            </div>
+            <div id="fp-panel-2" class="fp-panel" hidden inert>
+              <div class="fp-panel-inner">
+                <h3>15,000-URL Crawler QA</h3>
+                <p>High-volume web ingestion verification, XPath/CSS extractors, and 292 edge-case fixtures.</p>
+              </div>
+            </div>
+            <div id="fp-panel-3" class="fp-panel" hidden inert>
+              <div class="fp-panel-inner">
+                <h3>Search &amp; RAG Validation</h3>
+                <p>Relevance checks, latency SLAs, and multi-region failover verification.</p>
+              </div>
+            </div>
+            <div class="fp-empty" hidden>Select a project pill to view details.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Requirement Form -->
+    <section class="requirement-section" id="requirement-section">
+      <div class="container">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Share a QA or Automation Requirement</h2>
+        <form id="requirement-form" class="req-form" novalidate>
+          <div class="form-row">
+            <label for="sender-name">Your Name</label>
+            <input id="sender-name" name="name" type="text" required />
+          </div>
+          <div class="form-row">
+            <label for="sender-email">Your Email</label>
+            <input id="sender-email" name="email" type="email" required />
+          </div>
+          <div class="form-row">
+            <label for="req-scope">Requirement Type</label>
+            <input id="req-scope" name="scope" type="text" placeholder="QA Lead, Playwright Automation, API QA" />
+          </div>
+          <div class="form-row">
+            <label for="req-timeline">Timeline</label>
+            <input id="req-timeline" name="timeline" type="text" placeholder="Immediate / 2-4 weeks" />
+          </div>
+          <div class="form-row">
+            <label for="req-details">Requirement / Project Details</label>
+            <textarea id="req-details" name="details" rows="4" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button id="send-req-btn" type="submit" class="btn-primary">Send Requirement</button>
+            <a id="direct-mailto-link" class="btn-secondary" href="mailto:kaushiksharma30@gmail.com">Open Mail App</a>
+            <a
+              id="form-resume-btn"
+              class="btn-secondary"
+              href="Shubham_Sharma_Resume_Updated.pdf"
+              download="Shubham_Sharma_Resume_Updated.pdf"
+            >
+              Download Resume
+            </a>
+          </div>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
   </main>
+
+  <!-- Modal -->
+  <div id="scope-modal" class="scope-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button id="close-modal-btn" type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      <p id="modal-kicker" class="eyebrow"></p>
+      <h3 id="modal-title"></h3>
+      <p id="modal-summary"></p>
+      <h4 id="modal-subhead" hidden></h4>
+      <ul id="modal-points"></ul>
+      <div id="modal-defect-box" class="modal-defect-box" hidden>
+        <strong id="modal-defect-label"></strong>
+        <p id="modal-defect-text"></p>
+      </div>
+      <div class="modal-footer-actions">
+        <button id="modal-close-secondary-btn" type="button" class="btn-secondary">Close</button>
+        <a id="modal-req-btn" href="#requirement-section" class="btn-primary">Discuss This Scope</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div id="page-view-counter" class="pvc-box">
+        <span>Views:</span>
+        <span id="pvc-value" class="pvc-value">0</span>
+        <span id="pvc-status" class="pvc-status"></span>
+        <span id="pvc-announcement" class="sr-only" aria-live="polite"></span>
+        <button id="pvc-demo" type="button" hidden>+1 Demo Hit</button>
+      </div>
+      <div class="footer-actions">
+        <a
+          id="footer-resume-btn"
+          class="btn-secondary"
+          href="Shubham_Sharma_Resume_Updated.pdf"
+          download="Shubham_Sharma_Resume_Updated.pdf"
+        >
+          Resume PDF
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="mobile-nav-float" class="mobile-nav-float"></div>
+  <button id="back-to-top-arrow" class="back-to-top-arrow" type="button" aria-label="Back to top" aria-hidden="true">
+    &uarr;
+  </button>
 
   <script src="app.js"></script>
 </body>
