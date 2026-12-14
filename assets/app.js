@@ -329,22 +329,8 @@
         if (closeModalBtn) closeModalBtn.focus();
       }
 
-      function openCertModal(key) {
-        const item = certData[key];
-        if (!item || !modal || !modalTitle || !modalSummary || !modalPoints) return;
-        if (modalKicker) modalKicker.textContent = "SHUBHAM SHARMA · CERTIFICATION";
-        if (modalSubhead) modalSubhead.hidden = true;
-        if (modalDefectBox) modalDefectBox.hidden = true;
-        modalTitle.textContent = item.title;
-        modalSummary.textContent = item.summary;
-        modalPoints.innerHTML = "";
-        item.points.forEach((pt) => {
-          const li = document.createElement("li");
-          li.textContent = pt;
-          modalPoints.appendChild(li);
-        });
-        showScopeModalElement();
-        if (closeModalBtn) closeModalBtn.focus();
+      function openCertModal() {
+        // Intentionally disabled: certificate logos do not open a detail modal
       }
 
       window.openCaseModal = openCaseModal;
@@ -378,13 +364,8 @@
         if (!e || !e.target) return;
         if (e.target.closest("a") || e.target.closest("#scope-modal")) return;
 
-        const certEl = e.target.closest("[data-cert-key]");
-        if (certEl) {
-          const cKey = certEl.getAttribute("data-cert-key");
-          if (cKey) {
-            e.preventDefault();
-            openCertModal(cKey);
-          }
+        // Disabled: certificate logos should not open a details modal
+        if (e.target.closest("[data-cert-key]")) {
           return;
         }
 
@@ -791,23 +772,4 @@ measure();
  });
  update();
 })();
-
-document.addEventListener('DOMContentLoaded', () => {
-  const badges = document.querySelectorAll('.cert-badge');
-
-  badges.forEach((badge) => {
-    badge.removeAttribute('role');
-    badge.removeAttribute('tabindex');
-    badge.removeAttribute('data-modal');
-    badge.removeAttribute('data-cert');
-
-    badge.addEventListener(
-      'click',
-      (event) => {
-        event.preventDefault();
-        event.stopImmediatePropagation();
-      },
-      true
-    );
-  });
-});
+```[cite: 18]
